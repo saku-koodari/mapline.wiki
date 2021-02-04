@@ -1,9 +1,11 @@
 # Version 2021-02-04
-| col     |
-|---------|
-| id      |
-| parents |
-| details |
+| col        |
+|------------|
+| id         |
+| parents    |
+| details    |
+| start date |
+| end date   |
 
 ## Original'ish version
 _(from sketch.png)_
