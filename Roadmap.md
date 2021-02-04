@@ -11,4 +11,5 @@ I keep developing when I have time for this.
 ## Version +1.0
  - Similarity comparison of data
       - with AI?
+ - Custom map based on [Blue Marble](https://www.youtube.com/watch?v=C3Jwnp-Z3yE)
  - TODO
