@@ -1,4 +1,13 @@
+# Version 2021-02-04
+| col     |
+|---------|
+| id      |
+| parents |
+| details |
+
+## Original'ish version
 _(from sketch.png)_
+_(updated)_
 | Column name        | Column type | Example 1                         | Example 2              | Example 3 |
 |--------------------|-------------|---------------------------------|--------------------------|-----------|
 | id                 | identifier  | bce2500-uralic                  | bce2000-uralic           | ce2020-finnish |
@@ -8,4 +17,6 @@ _(from sketch.png)_
 | features           | JSON        | aggulantive, vowel harmony, etc | NULL (use previous?)     | aggulantive, vowel harmony, etc |
 | vocabulary         | list        | `not reconstructed` NULL        | NULL                     | kukka,kukkia,jee,noh |
 | details            | JSON        | haplogroup, nation X, etc       | NULL                     | finnish people       |
+
+
  
