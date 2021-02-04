@@ -3,9 +3,12 @@
 |------------|
 | id         |
 | parents    |
-| details    |
+| area       |
 | start date |
 | end date   |
+| vocabulary |
+| features   |
+| add-details|
 
 ## Original'ish version
 _(from sketch.png)_
