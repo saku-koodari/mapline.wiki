@@ -1,0 +1,14 @@
+# Roadmap of the project
+I keep developing when I have time for this.
+
+## Version 1.0.0
+1. Draw a map
+2. Draw a polygon on the map.
+3. Design the data model (no database yet)
+4. Draw polygons
+5. Animate polygons based on the data model.
+
+## Version +1.0
+ - Similarity comparison of data
+      - with AI?
+ - TODO
