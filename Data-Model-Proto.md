@@ -1,1 +1,12 @@
-test
+ - Letter Correspondes (Afro)
+ - Grammar (Afro, Austro)
+    - Cases
+ - Syntax (PIE)
+    - Word Order
+ - Phonology (PIE, Austro)
+    - CVC
+    - Letters
+        - Consonants
+        - Wovels 
+ - Morphology (PIE, Austro)
+    -  Pronouns? (Afro, PIE)
