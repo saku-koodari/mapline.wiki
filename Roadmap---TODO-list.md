@@ -10,8 +10,10 @@ I keep developing when I have time for this.
 
 ## Backlog
  - Host the app somewhere?
+ - publish
  - Edit existing data
     - Everything, not just map data
+ - Localization
  - Table: Culture
  - Table: Generic
     - For, eg: Genes, words, anything
