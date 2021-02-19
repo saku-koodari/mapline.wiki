@@ -11,6 +11,7 @@ I keep developing when I have time for this.
 ## Backlog
  - Host the app somewhere?
  - Edit existing data
+    - Everything, not just map data
  - Table: Culture
  - Table: Generic
     - For, eg: Genes, words, anything
