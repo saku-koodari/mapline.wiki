@@ -3,10 +3,14 @@ I keep developing when I have time for this.
 
 ## TODO list for Version 1.0.0
  - The version 1.0.0 is being specs at [the issue #11](https://github.com/saku-kaarakainen/mapline/issues/11)
-
+### version 1.0.0
+ - Shows (all) languages by year, as a timeline
+ - can be filtered based on "something", for example "Shows all uralic languges"
+     - It should result similar with the youtube video [History of the Uralic Langugages](https://www.youtube.com/watch?v=ROMikM-OAOc)
 
 ## Backlog
  - Host the app somewhere?
+ - Edit existing data
  - A possibility to link a language with a nation/tribe/etc
  - Similarity comparison of data
       - with AI?
