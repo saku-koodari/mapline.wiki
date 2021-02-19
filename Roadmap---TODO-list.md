@@ -11,6 +11,9 @@ I keep developing when I have time for this.
 ## Backlog
  - Host the app somewhere?
  - Edit existing data
+ - Table: Culture
+ - Table: Generic
+    - For, eg: Genes, words, anything
  - A possibility to link a language with a nation/tribe/etc
  - Similarity comparison of data
       - with AI?
